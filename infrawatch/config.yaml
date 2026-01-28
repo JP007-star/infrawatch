@@ -1,0 +1,7 @@
+cpu_threshold: 80
+memory_threshold: 80
+disk_threshold: 85
+
+log_file: app.log
+
+slack_webhook: "YOUR_SLACK_WEBHOOK_URL"

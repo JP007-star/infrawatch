@@ -1,0 +1,5 @@
+psutil
+requests
+pyyaml
+prometheus_client
+kubernetes
